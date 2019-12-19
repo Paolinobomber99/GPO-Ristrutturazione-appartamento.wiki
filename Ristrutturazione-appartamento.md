@@ -48,3 +48,35 @@ T = Time-Based (temporizzabile) : ogni obiettivo è legato ad una scadenza, e pr
 
 Tempo di realizzazione : 1 anno (52 settimane) - Inizio Gennaio
 Budget di partenza : 80000 (ottantamila).
+
+- ATTORI PRINCIPALI (STAKEHOLDER) :
+1. Cliente - Paolo Pedone ;
+2. Project Manager - Paolo Pedone ;
+3. Architetto - Andrea Solfino;
+4. Impresa Edile - A.S Edil S.A.S;
+5. Comune della Città - Torino ;
+6. Permessi per la ristrutturazione - Comune di Torino (10155) ;
+7. Finanziatori - Fondocassa, parenti, banca ;
+8. Persone coinvolte indirettamente - Condomini ;
+
+- AMBITO DI PROGETTO
+ 
+RISTRUTTURAZIONE APPARTAMENTO 
+
+- Project Manager 10% (idee e progetti da realizzare)
+- Architetto 20% (planimetria appartamento rivisitata 5%, progetto 15%)
+- Azienda Edile 40% (demolizione 5%, tubature 5%, impianti 10%, muratura 10%, installazione 10%)
+- Permessi 5% (comune)
+- Forniture 5% (accessori)
+- Finanziatori 20% (banca 18%, parenti 2%)
+
+- ANALISI DEI RISCHI :
+
+1. Ritardi alla base o in fase di esecuzione dei lavori da parte dell'impresa edile;
+2. Ritardi causati da una mal'organizzazione o imprevisti da parte dell'architetto;
+3. Possibili infortuni causati sul posto di lavoro, crolli improvvisi o ritardi per messa maggiore messa in sicurezza;
+4. Possibili danni agli appartamenti dei condomini vicini o alla struttura generale;
+5. Possibili danni alle apparecchiature da installare all'interno dell'appartamento o agli impianti ove 
+   collegarli(es:impianto idrico,elettrico,caldaia);
+6. Possibili imprevisti sui costi del lavoro pianificati in precedenza;
+7. Possibili revoche di permessi da parte del Comune o dai condomini;
